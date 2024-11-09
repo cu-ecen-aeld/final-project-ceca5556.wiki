@@ -3,7 +3,7 @@
 To further explore computer vision methods and deploy it as an embedded system application through the use of the Yocto build system.
 
 ### Goal
-Improving upon a pre-existing project that uses OpenCV and machine learning to detect stop signs and traffic lanes within a video or camera input. This will be done by restructuring the method that the application uses to process each frame such that the number of frames processed per second is relatively similar to that of the input's framerate.
+Improving upon a pre-existing project that uses OpenCV and machine learning to detect stop signs and traffic lanes within a video or camera input. This will be done by restructuring the method that the application uses to process each frame such that the number of frames processed per second is relatively similar to that of the input's framerate. The project will initially use video input, but could end up using a camera input as it progresses.
 
 # Target Build System
 The project will run on a Jetson Nano and thus must use Yocto as the build system.
@@ -13,7 +13,7 @@ As mentioned above, the project will use a Jetson Nano. The motivation for using
 
 Hardware used for the project:
 - Jetson Nano - 1
-- C270 Camera - 1 (for initial testing?)
+- C270 Camera - 1 (will be used depending on progress)
 
 # Open Source Projects Used
 - OpenCV 4
