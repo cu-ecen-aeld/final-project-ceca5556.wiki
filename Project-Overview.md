@@ -1,16 +1,23 @@
 # Overview
+### Motivation
+To further explore computer vision methods and deploy it as an embedded system application through the use of the Yocto build system.
+
+### Goal
+Improving upon a pre-existing project that uses OpenCV and machine learning to detect stop signs and traffic lanes within a video or camera input. This will be done by restructuring the method that the application uses to process each frame such that the number of frames processed per second is relatively similar to that of the input's framerate.
 
 # Target Build System
 The project will run on a Jetson Nano and thus must use Yocto as the build system.
 
 # Hardware Platform
-
+As mentioned above, the project will use a Jetson Nano. The motivation for using this board is due to this project uses code from another course project that has been built and runs on the Jetson environment, thus keeping consistency by using the same development and testing environment.
 
 Hardware used for the project:
 - Jetson Nano - 1
 - C270 Camera - 1 (for initial testing?)
 
 # Open Source Projects Used
+- OpenCV 4
+  - Using the C++ libraries
 
 # Previously Discussed Content
 - threads from assignments
@@ -21,7 +28,7 @@ Hardware used for the project:
 - OpenCV
   - Canny image transform
 - Machine learning 
-  - Histogram of Gradient (HOG)
+  - Histogram of Gradients (HOG)
 
 # Shared Material
 The main portion of the project will come from another course: ECEN 5763 (Embedded Computer Vision or ECV), specifically the final project. 
@@ -30,8 +37,8 @@ The final project taken from ECV is already a fully functional project that can 
 
 # Source Code Organization
 
-# Group Overview
 
 # Team project members:
+I, Cedric Camacho, will be working on this project alone.
 
 # Schedule Page
