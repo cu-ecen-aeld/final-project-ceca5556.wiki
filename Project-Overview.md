@@ -5,8 +5,11 @@ To further explore computer vision methods and deploy it as an embedded system a
 ### Goal
 Improving upon a pre-existing project that uses OpenCV and machine learning to detect stop signs and traffic lanes within a video or camera input. This will be done by restructuring the method that the application uses to process each frame such that the number of frames processed per second is relatively similar to that of the input's framerate. The project will initially use video input, but could end up using a camera input as it progresses.
 
+### Block diagram
 # Target Build System
 The project will use the Yocto build system to create an image for the hardware.
+
+![5713_block_diagram](https://github.com/user-attachments/assets/6eae5384-7488-4707-8488-0f686d831714)
 
 # Hardware Platform
 The hardware in question will be a Jetson Nano board.
@@ -36,9 +39,17 @@ The main portion of the project will come from another course: ECEN 5763 (Embedd
 The final project taken from ECV is already a fully functional project that can detect traffic lanes and stop signs. However, it is not very efficient. The video used to test the application was recorded at an assumed 30 frames per second. On the other hand, the application could only process an average of 9 frames per second. This can be attributed to the application's method of processing each frame which needs to be refined or implement an entirely new method to improve the efficiency.
 
 # Source Code Organization
+Both the Yocto build system and the application code will be hosted in [this](https://github.com/cu-ecen-aeld/final-project-ceca5556.git) repository, each under a separate subdirectory (e.g., build-system and application-code).
+
+The Yocto build system will be hosted in the [final-project-ceca5556](https://github.com/cu-ecen-aeld/final-project-ceca5556.git) repository
+
+The application code for the project will be hosted the [5713-final-project-application]() repository 
+
+**NEED TO PICK WHERE CODE WILL GO!!! SAME DIRECTORY (HERE) OR SEPARATE ONES**
 
 
 # Team project members:
 I, Cedric Camacho, will be working on this project alone.
 
 # Schedule Page
+The schedule can be found [here](https://github.com/users/ceca5556/projects/2)
