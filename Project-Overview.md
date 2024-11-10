@@ -45,7 +45,7 @@ The Yocto build system will be hosted in the [final-project-ceca5556](https://gi
 
 The application code for the project will be hosted the [5713-final-project-application]() repository 
 
-**NEED TO PICK WHERE CODE WILL GO!!! SAME DIRECTORY (HERE) OR SEPARATE ONES**
+_**NEED TO PICK WHERE CODE WILL GO!!! SAME DIRECTORY (HERE) OR SEPARATE ONES**_
 
 
 # Team project members:
