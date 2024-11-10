@@ -20,8 +20,11 @@ Hardware used for the project:
 - C270 Camera - 1 (will be used depending on progress)
 
 # Open Source Projects Used
-- OpenCV 4
+- [OpenCV](https://github.com/opencv/opencv)
   - Using the C++ libraries
+
+- [Stop sign detection](https://github.com/maurehur/Stop-Sign-detection_OpenCV/tree/master)
+  - using a pre-trained model
 
 # Previously Discussed Content
 - threads from assignments
@@ -32,7 +35,7 @@ Hardware used for the project:
 - OpenCV
   - Canny image transform
 - Machine learning 
-  - Histogram of Gradients (HOG)
+  - Histogram of Gradients (HOG) or Haar cascade
 
 # Shared Material
 The main portion of the project will come from another course: ECEN 5763 (Embedded Computer Vision or ECV), specifically the final project. 
