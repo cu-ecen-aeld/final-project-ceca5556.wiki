@@ -5,6 +5,8 @@ To further explore computer vision methods and deploy it as an embedded system a
 ### Goal
 Improving upon a pre-existing project that uses OpenCV and machine learning to detect stop signs and traffic lanes within a video or camera input. This will be done by restructuring the method that the application uses to process each frame such that the number of frames processed per second is relatively similar to that of the input's framerate. The project will initially use video input, but could end up using a camera input as it progresses.
 
+An additional optional goal: setup the system to work in a practical setting using a camera input. This would require setting up the system to work within a car and possibly with a monitor to track how well it works
+
 ### Block diagram
 ![5713_block_diagram](https://github.com/user-attachments/assets/6eae5384-7488-4707-8488-0f686d831714)
 
@@ -24,7 +26,7 @@ Hardware used for the project:
   - Using the C++ libraries
 
 - [Stop sign detection](https://github.com/maurehur/Stop-Sign-detection_OpenCV/tree/master)
-  - using a pre-trained model
+  - using only the pre-trained model (the XML file) 
 
 # Previously Discussed Content
 - threads from assignments
