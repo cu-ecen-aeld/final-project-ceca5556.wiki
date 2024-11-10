@@ -6,10 +6,11 @@ To further explore computer vision methods and deploy it as an embedded system a
 Improving upon a pre-existing project that uses OpenCV and machine learning to detect stop signs and traffic lanes within a video or camera input. This will be done by restructuring the method that the application uses to process each frame such that the number of frames processed per second is relatively similar to that of the input's framerate. The project will initially use video input, but could end up using a camera input as it progresses.
 
 ### Block diagram
+![5713_block_diagram](https://github.com/user-attachments/assets/6eae5384-7488-4707-8488-0f686d831714)
+
+
 # Target Build System
 The project will use the Yocto build system to create an image for the hardware.
-
-![5713_block_diagram](https://github.com/user-attachments/assets/6eae5384-7488-4707-8488-0f686d831714)
 
 # Hardware Platform
 The hardware in question will be a Jetson Nano board.
