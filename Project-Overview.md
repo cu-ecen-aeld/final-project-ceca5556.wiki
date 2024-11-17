@@ -8,17 +8,17 @@ Improving upon a pre-existing project that uses OpenCV and machine learning to d
 An additional optional goal: setup the system to work in a practical setting using a camera input. This would require setting up the system to work within a car and possibly with a monitor to track how well it works
 
 ### Block diagram
-![5713_block_diagram](https://github.com/user-attachments/assets/6eae5384-7488-4707-8488-0f686d831714)
+![5713_block_diagram_rasp](https://github.com/user-attachments/assets/35bbac75-0bcb-43f9-a431-201b9a263e18)
 
 
 # Target Build System
 The project will use the Yocto build system to create an image for the hardware.
 
 # Hardware Platform
-The hardware in question will be a Jetson Nano board.
+The hardware in question is a Raspberry Pi 3.
 
 Hardware used for the project:
-- Jetson Nano - 1
+- Raspberry Pi 3 - 1
 - C270 Camera - 1 (will be used depending on progress)
 
 # Open Source Projects Used
