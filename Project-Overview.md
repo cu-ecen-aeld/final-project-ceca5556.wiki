@@ -44,6 +44,8 @@ The main portion of the project will come from another course: ECEN 5763 (Embedd
 
 The final project taken from ECV is already a fully functional project that can detect traffic lanes and stop signs. However, it is not very efficient. The video used to test the application was recorded at an assumed 30 frames per second. On the other hand, the application could only process an average of 9 frames per second. This can be attributed to the application's method of processing each frame which needs to be refined or implement an entirely new method to improve the efficiency.
 
+A challenge set video from ECV named [IMG_2839_MOV_AdobeExpress.mp4](https://o365coloradoedu-my.sharepoint.com/personal/siewerts_colorado_edu/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fsiewerts%5Fcolorado%5Fedu%2FDocuments%2FESEE%2DWeb%2DResources%2FECV%2D5763%2DCU%2FChallenge%2DSet%2DVideo%2FColorado%2DChallenge%2DSet%2FBoulder%5Fvideos%5FSet1) will also be used as the input video.
+
 # Source Code Organization
 The Yocto build system will be hosted in the [final-project-ceca5556](https://github.com/cu-ecen-aeld/final-project-ceca5556.git) repository
 
