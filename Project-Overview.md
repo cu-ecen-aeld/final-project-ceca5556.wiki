@@ -33,7 +33,7 @@ Hardware used for the project:
 - Linked list of threads and/or circular buffer for storing and tracking frames
 - Yocto related content from assignments
 - SIGEV_THREAD POSIX timer
- - covered in lectures but not used in any previous assignments
+  - covered in lectures but not used in any previous assignments
 
 # New Content
 - OpenCV
