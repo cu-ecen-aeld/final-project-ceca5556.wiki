@@ -32,12 +32,15 @@ Hardware used for the project:
 - threads from assignments
 - Linked list of threads and/or circular buffer for storing and tracking frames
 - Yocto related content from assignments
+- SIGEV_THREAD POSIX timer
+ - covered in lectures but not used in any previous assignments
 
 # New Content
 - OpenCV
   - Canny image transform
 - Machine learning 
   - Histogram of Gradients (HOG) or Haar cascade
+
 
 # Shared Material
 The main portion of the project will come from another course: ECEN 5763 (Embedded Computer Vision or ECV), specifically the final project. 
