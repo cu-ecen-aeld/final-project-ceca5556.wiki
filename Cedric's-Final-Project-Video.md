@@ -2,7 +2,7 @@
 This page provides an overview of Cedric's contribution to AESD Final Project: Advanced Driver Assistance System
 
 # Video Outline
-Demo video link: <INSERT LINK>
+Demo video link: [DEMO VID](https://drive.google.com/file/d/1H0Qx2nHiKLe3EuSCWGSxtVnpT05GAaaR/view?usp=sharing)
 
 The video demonstrates
  - Annotated video
