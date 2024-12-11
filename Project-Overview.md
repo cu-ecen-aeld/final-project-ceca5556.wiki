@@ -61,6 +61,9 @@ I, Cedric Camacho, will be working on this project alone.
 # Schedule Page
 The schedule can be found [here](https://github.com/users/ceca5556/projects/2)
 
+# Student Video Demo
+Stuent video demo is found [here](https://github.com/cu-ecen-aeld/final-project-ceca5556/wiki/Cedric's-Final-Project-Video)
+
 # Future Work
  - get target hardware to meet definition of done from [#9](https://github.com/users/ceca5556/projects/2/views/1?pane=issue&itemId=87158248&issue=cu-ecen-aeld%7Cfinal-project-ceca5556%7C9) 
  - adjust the region of interest portion of code to more modular (not hard coded for a specific video) to accommodate different videos and cameras. Additionally, adjust code in order to safely test camera functionality in a practical setting (outside, in a car, etc.)
