@@ -22,6 +22,9 @@ The video demonstrates
 - getting the Raspberry Pi 3 to render more than 1-2 frames per second (not able to fix)
   - gstreamer could only render the test video at 1-2 FPS
   - bypassing display with OpenCV's save video function did not improve it
+- vpshere memory usage exceeded
+  - when using higher resolutions
+  - had to limit threads when using saving higher resolution video
 
 
 # Lessons Learned
